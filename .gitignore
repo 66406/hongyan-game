@@ -1,0 +1,6 @@
+# 隐私/环境文件，绝不入库
+.workbuddy/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
